@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANICATALOG — Budi Priyonggo (2518026)</title>
+  <meta name="description" content="Katalog Anime Editorial menggunakan Jikan API v4 oleh Budi Priyonggo (NIM 2518026)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand" aria-label="AniCatalog Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">ANICATALOG</span>
+      </a>
+
+      <form id="search-form" class="search-form" role="search">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Cari judul anime..."
+          autocomplete="off"
+          aria-label="Cari judul anime"
+        />
+        <kbd id="search-shortcut" class="kbd-hint" aria-hidden="true">/</kbd>
+        <button id="clear-search-btn" type="button" class="clear-btn hidden" aria-label="Hapus pencarian">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </form>
+
+      <div class="creator-identity" title="Identitas Pembuat">
+        <span>Budi Priyonggo</span>
+        <span class="sep">&bull;</span>
+        <span class="nim">2518026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="featured-hero" class="featured-hero hidden" aria-label="Featured Spotlight"></section>
+
+    <section class="controls-bar" aria-label="Filter dan Kategori">
+      <div class="controls-left">
+        <div class="category-tabs" role="tablist" aria-label="Kategori Katalog">
+          <button type="button" class="tab-btn active" data-mode="top" role="tab" aria-selected="true">Top Anime</button>
+          <button type="button" class="tab-btn" data-mode="season" role="tab" aria-selected="false">Season Now</button>
+          <button type="button" class="tab-btn" data-mode="upcoming" role="tab" aria-selected="false">Upcoming</button>
+        </div>
+      </div>
+
+      <div class="controls-right">
+        <span id="data-source-label" class="mono-meta source-tag">JIKAN V4</span>
+        <span id="result-count" class="mono-meta">0 TITLES</span>
+
+        <label for="genre-select" class="sr-only">Filter Genre</label>
+        <select id="genre-select" class="select-input" aria-label="Filter berdasarkan genre">
+          <option value="">Semua Genre</option>
+          <option value="1">Action</option>
+          <option value="2">Adventure</option>
+          <option value="4">Comedy</option>
+          <option value="8">Drama</option>
+          <option value="10">Fantasy</option>
+          <option value="14">Horror</option>
+          <option value="7">Mystery</option>
+          <option value="22">Romance</option>
+          <option value="24">Sci-Fi</option>
+          <option value="36">Slice of Life</option>
+          <option value="30">Sports</option>
+          <option value="37">Supernatural</option>
+        </select>
+
+        <button id="reset-filters-btn" type="button" class="btn-ghost hidden">Reset</button>
+      </div>
+    </section>
+
+    <div id="active-status" class="active-status hidden" aria-live="polite"></div>
+
+    <section aria-label="Daftar Anime">
+      <div id="anime-grid" class="anime-grid"></div>
+
+      <div id="state-message" class="state-box hidden" role="status" aria-live="polite"></div>
+
+      <div id="pagination-wrap" class="pagination-wrap hidden">
+        <p id="pagination-info" class="pagination-info"></p>
+        <button id="load-more-btn" type="button" class="btn-primary">
+          <span>Muat Lebih Banyak</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">ANICATALOG</span>
+        <span class="footer-meta">Jikan API v4 &bull; Pemrograman Web</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-label">AUTHOR</span>
+        <span class="footer-author">Budi Priyonggo</span>
+        <span class="footer-nim">NIM 2518026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

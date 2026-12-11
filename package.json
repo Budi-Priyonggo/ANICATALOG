@@ -1,0 +1,23 @@
+{
+  "name": "anicatalog-jikan",
+  "version": "1.0.0",
+  "description": "Website Katalog Anime modern berbasis Node.js, Express.js, HTML5, CSS3, dan Vanilla JavaScript (ES6+) menggunakan Jikan API v4.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "anime",
+    "catalog",
+    "jikan-api",
+    "nodejs",
+    "express",
+    "vanilla-javascript"
+  ],
+  "author": "Budi Priyonggo <2518026>",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
